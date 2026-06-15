@@ -1,0 +1,9 @@
+# Binaire APK lourd (67 Mo) — ne pas versionner
+*.xapk
+*.apk
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
