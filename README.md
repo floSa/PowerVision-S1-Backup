@@ -92,3 +92,14 @@ Lancer l'application et cliquer sur activer et mettez n'importe quoi comme numé
 #### 5. Important !!!!!!!!!! Désactiver le proxy
 
 Sur Iphone : Réglages > Wi-Fi -> l'icone i (Le nom de votre wifi) > Configurer le proxy > Sélectionnez "Désactivé" & Cliquer sur enregistrer
+
+
+#### 6. (Facultatif) Vérifier le serveur sans téléphone
+
+Le serveur démarré, le script `essai_telephone.py` (présent seulement dans ce dépôt) joue le rôle du téléphone :
+
+```bash
+python3 essai_telephone.py 127.0.0.1:8888
+```
+
+Ses requêtes sont imaginées d'après le code : il ne prouve pas que la vraie application PowerVision envoie les mêmes.
