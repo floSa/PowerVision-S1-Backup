@@ -80,7 +80,7 @@ docker-compose up -d
 
 Sur Iphone : Réglages > Wi-Fi -> l'icone i (Le nom de votre wifi) > Configurer le proxy > Manuel :
     - Serveur : IP local de votre PC (Par exemple chez Orange 192.168.1.?? )
-    - Port : 80
+    - Port : 8888
     - Cliquez sur enregistrer
 
 Sur android, ça doit être pareil
